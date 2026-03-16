@@ -1,0 +1,164 @@
+/* الخط العربي المزخرف */
+body {
+    font-family: 'Scheherazade', serif;
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    /* خلفية السجاد الفارسي */
+    background: url('nn2/JQAD5977.PNG') no-repeat center center fixed;
+    background-size: cover;
+}
+
+/* صفحة البداية */
+#landing {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+}
+.title{
+
+background: rgba(63, 63, 63, 0.6); /* خلفية بيضاء شفافة */
+
+display: inline-block;
+
+padding:10px 25px;
+
+border-radius:10px;
+
+}
+.greeting {
+    font-size: 5rem;
+    color: #f5f0e6;
+    text-shadow: 3px 3px 10px rgba(0,0,0,0.6);
+    margin-bottom: 20px;
+    text-align: center;
+    margin-bottom: 50px;
+    font-family: 'Amiri',serif;
+}
+
+
+/* زر يلا نلعب احترافي */
+#playBtn {
+    padding: 18px 50px;
+    font-size: 1.6rem;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(145deg, #cacaca, #aca7a1);
+    cursor: pointer;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.4);
+    color: #000000;
+    font-weight: bold;
+    transition: transform 0.3s, box-shadow 0.3s, background 0.3s;
+}
+
+
+#playBtn:hover {
+    transform: scale(1.1) rotate(-1deg);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+    background: linear-gradient(145deg, #c0a98c, #d4bfa3);
+}
+#playBtn.play-icon{
+    width: 24px;
+    height: 24px;
+    vertical-align: middle;
+    margin-right: 8px;
+} 
+/* صفحة الألعاب */
+#games {
+    width: 90%;
+    max-width: 1200px;
+    padding: 20px;
+    text-align: center;
+    color: #f5f0e6;
+}
+
+#games h2 {
+    font-size: 5rem;
+    color: #ffffff;
+    margin-bottom: 40px;
+    text-align: center;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+}
+
+/* Grid البطاقات */
+.game-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+/* البطاقات */
+.game-card {
+    background-color: rgba(102, 100, 97, 0.9);
+    border-radius: 10px;
+    padding: 10px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.game-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.4);
+}
+
+.game-card img {
+    width: 100%;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+.game-card h3{
+    color: #000;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.4);
+}
+
+.game-card button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    background-color: rgba(243, 238, 238, 0.9);
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.game-card button:hover {
+    background-color: rgb(182, 181, 181);
+}
+#reaction-mimic #mimic-game {
+    background-color: #222;  /* خلفية داكنة */
+    color: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+#reaction-mimic #action-display img,
+#reaction-mimic #action-display video {
+    width: 250px;
+    height: auto;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+#reaction-mimic #next-btn {
+    margin-top: 10px;
+    padding: 10px 25px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background-color: #f5a623;
+    color: #fff;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#reaction-mimic #next-btn:hover {
+    background-color: #ffb84d;
+}

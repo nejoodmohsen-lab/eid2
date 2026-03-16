@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ألعاب العيد</title>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div id="landing">
+    <h1 class="greeting">كل عام وأنتم بخير </h1>
+   
+    <button id="playBtn"> START </button>
+    
+</div>
+
+<div id="games" style="display:none;">
+    <h2 class="title">الألعاب</h2>
+    <div class="game-grid">
+        <div class="game-card">
+            <img src="nn2/IMG_0515.PNG" alt="لعبة 1">
+            <h3>  اسرع واحد</h3>   
+             <button onclick="location.href='faster.html'">العب </button>     
+        </div>
+        <div class="game-card">
+            <img src="nn2/IMG_0570.PNG" alt="لعبة 2">
+            <h3> جاوب غلط</h3>
+            <button onclick="location.href='ft.html'"> العب</button>
+        </div>
+        <div class="game-card">
+            <img src="nn2/IMG_0569.PNG" alt="لعبة 3">
+            <h3>خمن الطبخة</h3>
+           <button onclick="location.href='recipe.html'">العب </button>
+        </div>
+        <div class="game-card">
+            <img src="nn2/IMG_0516.PNG" alt="لعبة 4">
+            <h3>تحدي التقليد</h3>
+            <button onclick="location.href='dance.html'"> العب</button>
+            <div id="mimic-game" style="display: none; margin-top:15px0;">
+                <div id="action-display" style="text-align: center;"></div>
+                <button id="next-btn">next</button>
+            </div>
+        </div>
+        
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

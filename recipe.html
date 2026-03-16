@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>خمن الطبخة </title>
+<link rel="stylesheet" href="recipe.css">
+</head>
+<body>
+
+<h1 class="title">خمن الطبخة </h1>
+
+<div class="game-box">
+
+<!-- المكونات -->
+<div id="ingredients" class="ingredients"></div>
+
+<!-- زر اظهار الإجابة -->
+<button id="showAnswerBtn">اظهر الإجابة</button>
+
+<!-- قسم الإجابة وصورة الطبخة -->
+<div id="answerSection" class="answer-section">
+<img id="recipeImg" src="" alt="صورة الطبخة">
+<p id="answer" class="answer"></p>
+</div>
+
+<!-- زر التالي -->
+<button id="nextBtn" style="display:none;">التالي</button> 
+<div id="endGame" style="display:none;">
+    <h2>🎉 انتهت اللعبة</h2>
+    <button onclick="goToGames()">العودة للألعاب</button>
+</div>
+
+</div>
+
+
+<script src="recipe.js"></script>
+</body>
+</html>

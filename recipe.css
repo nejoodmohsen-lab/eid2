@@ -1,0 +1,119 @@
+body{
+    text-align:center;
+    font-family:'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg,#f5f0e6,#e8dfd1);
+    padding:40px;
+        background: url('SSS.JPG') no-repeat center center fixed;
+    background-size: cover;
+}
+
+h1{
+    font-size:40px;
+   color:#fffefd;
+    margin-bottom:30px;
+    text-shadow:2px 2px 8px rgba(0,0,0,0.2);
+}
+
+.game-box{
+    background:white;
+    width:500px;
+    margin:auto;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 10px 35px rgba(0,0,0,0.2);
+}
+
+/* المكونات أفقية مع تأثير دخول */
+.ingredients{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.ingredient-item{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background:#f0e2cf;
+    padding:8px;
+    border-radius:12px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.15);
+    font-weight:bold;
+    font-size:16px;
+    opacity:0;
+    transform: translateY(20px);
+    animation: fadeInUp 0.5s forwards;
+}
+
+.ingredient-item img{
+    width:50px;
+    height:50px;
+    object-fit:cover;
+    border-radius:8px;
+    margin-bottom:5px;
+}
+
+/* حركة fade-in */
+@keyframes fadeInUp{
+    to{
+        opacity:1;
+        transform: translateY(0);
+    }
+}
+
+/* قسم الإجابة مع تأثير fade-in */
+.answer-section{
+    display:none;
+    animation: fadeIn 0.8s forwards;
+}
+
+@keyframes fadeIn{
+    from {opacity:0;}
+    to {opacity:1;}
+}
+
+#recipeImg{
+    width:100%;
+    max-height:300px;
+    border-radius:15px;
+    margin:15px 0;
+    box-shadow:0 8px 20px rgba(0,0,0,0.2);
+    object-fit:cover;
+}
+
+.answer{
+    font-size:28px;
+    font-weight:bold;
+    color:#a35c23;
+    margin:20px 0;
+}
+
+button{
+    padding:12px 30px;
+    font-size:18px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    background: linear-gradient(135deg,#c9b89a,#a89372);
+    color:white;
+    margin:10px;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:translateY(-3px);
+    background: linear-gradient(135deg,#a89372,#8f7b5e);
+}
+.title{
+
+background: rgba(63, 63, 63, 0.6); /* خلفية بيضاء شفافة */
+
+display: inline-block;
+
+padding:10px 25px;
+
+border-radius:10px;
+
+}
